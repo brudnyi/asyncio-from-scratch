@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asyncio-scratch"
+version = "0.1.0"
+description = "Asyncio from scratch refactored into a Python package"
+authors = [{name = "Auto Refactor", email = "noreply@example.com"}]
+requires-python = ">=3.8"
